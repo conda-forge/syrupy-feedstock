@@ -1,5 +1,5 @@
 {% set name = "syrupy" %}
-{% set version = "7.0.4" %}
+{% set version = "8.0.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/syrupy-{{ version }}.tar.gz
-  sha256: c800567e58860075a8b1da7743f5eb2f711edb3cf55895207cb897c3948b792a
+  sha256: 6e5c612fd85e7c8fc4f79ad1fae1c0ecdf701900dd267ceab1b85083f7b6a1f5
 
 build:
   noarch: python
